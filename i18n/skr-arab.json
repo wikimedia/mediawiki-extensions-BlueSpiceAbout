@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"bs-bluespiceabout-desc": "BlueSpice بارے معلومات",
+	"bs-bluespiceabout-about-bluespice": "BlueSpice بارے",
+	"bluespiceabout": "BlueSpice بارے",
+	"action-bluespiceabout-viewspecialpage": "خاص ورقہ \"{{int:bs-bluespiceabout-about-bluespice}}\" ݙیکھو",
+	"right-bluespiceabout-viewspecialpage": "خاص ورقے [[Special:BlueSpiceAbout]] تئیں پُڄ"
+}
